@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CloudTask | Workspace</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<div class="app-layout">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">C</div>
+            <span>CloudTask</span>
+        </div>
+
+        <p class="menu-label">WORKSPACE</p>
+        <a class="nav-item active" href="#">▦ &nbsp; Overview</a>
+        <a class="nav-item" href="#tasks">☷ &nbsp; My Tasks</a>
+
+        <div class="sidebar-bottom">
+            <div class="profile">
+                <div class="avatar">U</div>
+                <div>
+                    <strong>Workspace User</strong>
+                    <small>Personal Account</small>
+                </div>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">WORKSPACE / OVERVIEW</p>
+                <h1>Good day, User 👋</h1>
+                <p class="subtitle">Manage your work and stay productive.</p>
+            </div>
+
+            <div class="top-status">
+                <span class="status-dot"></span>
+                System Online
+            </div>
+        </header>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <span>Total Tasks</span>
+                <h2 id="totalCount">0</h2>
+                <small>All your tasks</small>
+            </div>
+
+            <div class="stat-card">
+                <span>Completed</span>
+                <h2 id="completedCount">0</h2>
+                <small>Successfully finished</small>
+            </div>
+
+            <div class="stat-card">
+                <span>Pending</span>
+                <h2 id="pendingCount">0</h2>
+                <small>Waiting for action</small>
+            </div>
+        </section>
+
+        <section class="content-grid">
+
+            <div class="panel task-panel" id="tasks">
+                <div class="panel-heading">
+                    <div>
+                        <h2>My Tasks</h2>
+                        <p>Your current activities</p>
+                    </div>
+                    <span class="live-badge">LIVE DATA</span>
+                </div>
+
+                <div id="taskList" class="task-list">
+                    <p class="empty-state">Loading tasks...</p>
+                </div>
+            </div>
+
+            <div class="panel form-panel">
+                <div class="panel-heading">
+                    <div>
+                        <h2>Create Task</h2>
+                        <p>Add something to your workspace</p>
+                    </div>
+                </div>
+
+                <form id="taskForm">
+                    <label for="title">Task title</label>
+                    <input
+                            type="text"
+                            id="title"
+                            placeholder="e.g. Complete project report"
+                            required
+                    >
+
+                    <label for="description">Description</label>
+                    <textarea
+                            id="description"
+                            placeholder="Describe your task..."
+                            rows="5"
+                    ></textarea>
+
+                    <button type="submit" class="primary-btn" id="submitBtn">
+                        + Create Task
+                    </button>
+                </form>
+
+                <div id="message" class="message" role="status"></div>
+            </div>
+
+        </section>
+
+        <footer>
+            CloudTask © 2026 · Built with Java & Spring Boot
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>
